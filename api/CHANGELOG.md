@@ -3,6 +3,14 @@
 Changes to Tela's API for apps, newest first. See [policy.md](policy.md) for how changes are made
 and announced.
 
+## 2026-12-08
+
+- **A blog's `feeds` leave out any feed whose address carries a credential**: a user or password,
+  or a query parameter named like a key or token (RSSHub's `key` and `code`, `token`, `auth`,
+  `api_key` and the like). `GET /v1/sites/{id}` lists the blog's other feeds, and
+  `POST /v1/feeds/discover` no longer offers such a feed from the feeds Tela keeps, unless it is
+  the address you sent or the one it redirected to. The format did not change.
+
 ## 2026-11-25
 
 - **`removed.articles` also lists posts Tela removed**, which it does, rarely, for one its blog took
