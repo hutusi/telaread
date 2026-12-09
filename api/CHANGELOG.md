@@ -3,6 +3,16 @@
 Changes to Tela's API for apps, newest first. See [policy.md](policy.md) for how changes are made
 and announced.
 
+## 2026-12-09
+
+- **A feed's `feedUrl` leaves out a credential the member did not add.** When a feed's stored
+  address carries a user, a password or a parameter named like a key or token, and the member is
+  not the one who added the feed, `feedUrl` is that address without them, in `/v1/sync`'s `feeds`,
+  `POST /v1/feeds` and `/v1/articles/{id}`; rows synced before are sent again. Feeds are shared,
+  and these carried the key another member typed. The format did not change; the meaning of
+  `feedUrl` narrowed for those feeds without notice, as a security fix (see
+  [policy.md](policy.md)).
+
 ## 2026-12-08
 
 - **A blog's `feeds` leave out any feed whose address carries a credential**: a user or password,
