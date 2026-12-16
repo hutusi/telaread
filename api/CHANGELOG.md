@@ -3,6 +3,15 @@
 Changes to Tela's API for apps, newest first. See [policy.md](policy.md) for how changes are made
 and announced.
 
+## 2026-12-14
+
+- **A body's `html` may hold MathML.** A formula a blog writes as TeX (in dollars, `\(…\)`,
+  `\[…\]`, an `equation` environment, MathJax's scripts, KaTeX's output or a TeX image service's
+  picture) is now an inline `<math>` element in `blocks[].html` from `/v1/bodies` and content
+  objects, with `display="block"` when displayed and its TeX in `alttext`. Browsers and most web
+  views draw MathML as it is; an app that does not can draw `alttext` itself. Posts with math get
+  a new version, so a new `contentKey`. The format did not change.
+
 ## 2026-12-09
 
 - **A feed's `feedUrl` leaves out a credential the member did not add.** When a feed's stored
