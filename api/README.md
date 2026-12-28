@@ -8,12 +8,12 @@ app or a command-line tool.
 - **Base URL:** `https://api.telaread.com`
 - **Version:** v1, in **preview** (see [policy.md](policy.md)): it can still change in ways that
   break an app, with 14 days' notice to every live app's developer.
-- **Who may use it:** any Tela member may register an app, in Settings → Developer. Tela's
+- **Who may use it:** any Tela member may register an app, in Settings → Apps. Tela's
   operator reviews apps when their developers ask, and handles reports of them.
 
 ## How it works
 
-1. You register your app in Settings → Developer on telaread.com and get a `client_id`
+1. You register your app in Settings → Apps on telaread.com and get a `client_id`
    (`tela_app_…`) at once.
 2. Your app sends the member's browser to `https://telaread.com/connect`. They sign in to Tela
    there, if they are not already, and see your app's name, developer and privacy policy, what it
@@ -47,7 +47,7 @@ as any member.
 
 ## Registering an app
 
-Sign in to <https://telaread.com> and open **Settings → Developer**. Register the app with:
+Sign in to <https://telaread.com> and open **Settings → Apps**. Register the app with:
 
 - its name, and who makes it (a person or a company). Only Tela's own apps may use the word
   "Tela" in either, and neither may hold invisible characters. Your Tela handle is shown beside an
@@ -70,7 +70,7 @@ Testing, review requests and deletes together).
 
 A new app starts in **Testing**: only your account can connect it, on the real `telaread.com`.
 Build and test against your own subscriptions; Testing has the same limits and rules as Live.
-When you are ready, make it **Live** in Settings → Developer, and any member can connect it. Your
+When you are ready, make it **Live** in Settings → Apps, and any member can connect it. Your
 `client_id` stays the same. Going back to Testing ends every other member's connection.
 
 Use a separate Tela account for testing if you do not want your own reading changed by a buggy
@@ -85,7 +85,7 @@ Tela's operator doesn't check apps before they go Live. An app Tela has not revi
   (your own connection is free);
 - can't ask for the member's email address.
 
-Ask for a review in Settings → Developer, with a note on what the app does and whether it needs
+Ask for a review in Settings → Apps, with a note on what the app does and whether it needs
 members' email addresses, and why. A review lifts the limit and may allow the email permission.
 Changing anything members read on a reviewed app (its name, developer, homepage, privacy policy,
 redirect URIs or scope) clears its review, and you can ask again. Members already connected stay

@@ -242,7 +242,7 @@ share them between members.
 
 A connection ends, and every device's tokens with it, when:
 
-- the member disconnects your app in Settings → Connected apps;
+- the member disconnects your app in Settings → Apps;
 - the member sets, changes or resets their password, links Google or GitHub, or signs out
   everywhere;
 - the operator signs the member out, or suspends them;

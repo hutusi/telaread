@@ -55,11 +55,11 @@ Every change that needs an app to act is announced in three places:
 - [CHANGELOG.md](CHANGELOG.md) in this folder;
 - `/meta`: a version's `status` and `sunsetAt`, and its `features`.
 
-Keep your contact address current: change it in Settings → Developer.
+Keep your contact address current: change it in Settings → Apps.
 
 ## Rules for developers
 
-You accept these when you register an app in Settings → Developer. An app that breaks them can be
+You accept these when you register an app in Settings → Apps. An app that breaks them can be
 cut off, for every member at once, and its developer's account suspended.
 
 - **Your app is yours.** Registering it doesn't make Tela responsible for it. Tela doesn't check an
