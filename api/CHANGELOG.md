@@ -3,6 +3,16 @@
 Changes to Tela's API for apps, newest first. See [policy.md](policy.md) for how changes are made
 and announced.
 
+## 2027-01-02
+
+- **A feed's or a post's number works only for what Tela has shown the member.** A blog another member
+  added for themselves cannot be reached by its number: a `subscribe` to it is `rejected` with
+  `invalid`, and a like, recommendation or highlight of its posts changes nothing. Whatever a sync, a
+  public page or a search gave your app is not affected.
+- **`feedId` from `POST /v1/feeds/discover` is null for such a feed**, as for one new to Tela. Add it
+  by its address with `POST /v1/feeds`, as before; it takes nothing from the day's count. The format
+  did not change; both narrowed without notice, as a security fix (see [policy.md](policy.md)).
+
 ## 2026-12-14
 
 - **A body's `html` may hold MathML.** A formula a blog writes as TeX (in dollars, `\(…\)`,
